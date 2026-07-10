@@ -7,7 +7,7 @@ setup(
     python_requires='>=3.10, <3.12',
     install_requires=[
         'pandas>=2.1.0',
-        'numpy>=1.26, <2.0'
+        'numpy>=1.26, <2.0',
         'tqdm>=4.65.0',
         'matplotlib>=2.2.3',
         'networkx>=3.1'],
@@ -17,5 +17,8 @@ setup(
         'notebooks': ['jupyter>=1.0.0',
         'ipykernel>=6.26.0',
         'notebook>=6.5.4']},
-    packages=find_packages(include=['pysalt*'])
+    packages=find_packages(include=['py_salt', 'py_salt.*']) + ['assets'],
+    package_data={
+        'assets': ['salt_event_mapping.tsv', 'salt_event_roots.json'],
+    },
 )
