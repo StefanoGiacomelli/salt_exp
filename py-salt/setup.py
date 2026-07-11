@@ -19,6 +19,10 @@ setup(
         'notebook>=6.5.4']},
     packages=find_packages(include=['py_salt', 'py_salt.*']) + ['assets'],
     package_data={
-        'assets': ['salt_event_mapping.tsv', 'salt_event_roots.json'],
+        'assets': [
+            'salt_event_mapping.tsv',
+            'salt_event_roots.json',
+            'bst_salt_mapping.tsv',
+        ],
     },
 )
